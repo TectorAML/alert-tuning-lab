@@ -1,13 +1,13 @@
 # alert-tuning-lab
 
-[![CI](https://github.com/ara-avetisyan-git/alert-tuning-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/ara-avetisyan-git/alert-tuning-lab/actions)
+[![CI](https://github.com/TectorAML/alert-tuning-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/TectorAML/alert-tuning-lab/actions)
 
 A small laboratory for the work that follows every transaction-monitoring launch: **choosing thresholds with evidence, testing what
 they miss, and documenting the decision** so that an inspector or a second line can follow it.
 
 Most open repositories show monitoring *rules*. Few show the method for **reducing false alerts without losing true ones** and the
 paperwork around it. This lab does, on data with ground truth (from
-[`aml-synthetic-data`](https://github.com/ara-avetisyan-git/aml-synthetic-data), a bundled sample is included):
+[`aml-synthetic-data`](https://github.com/TectorAML/aml-synthetic-data), a bundled sample is included):
 
 1. **Nine rules** with documented parameters (structuring, fan-in, fan-out, pass-through, dormant wake-up, branch hopping, circular
    transfers, overpayment and refund, profile deviation).
@@ -23,7 +23,7 @@ Standard library only; Python 3.10+. The full pipeline runs in about 10 seconds 
 ## Quick start
 
 ```bash
-git clone https://github.com/ara-avetisyan-git/alert-tuning-lab.git
+git clone https://github.com/TectorAML/alert-tuning-lab.git
 cd alert-tuning-lab
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
